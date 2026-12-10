@@ -107,7 +107,7 @@ footer{border-top:1px solid var(--line);padding:28px 0}
 <nav class="nav">
   <div class="nav-in">
     <span class="logo"><span class="px px-sm mark"></span>TIDY SHEET</span>
-    <a class="btn btn-dark" href="mailto:kauf.ben@gmail.com">Contact</a>
+    <a class="btn btn-dark" href="mailto:hello@tidysheet.co">Contact</a>
   </div>
 </nav>
 
@@ -187,7 +187,7 @@ footer{border-top:1px solid var(--line);padding:28px 0}
         <p id="msg" class="msg">Ben gave you a code with this link.</p>
       </form>
       <div id="open" class="open">
-        <a id="dl" class="btn btn-light" href="#" rel="noopener">Download Tidy Sheet 0.9.8</a>
+        <a id="dl" class="btn btn-light" href="#" rel="noopener">Download Tidy Sheet 0.9.9</a>
         <p class="meta">Mac · macOS 14 or later · Apple silicon and Intel · <span class="mono">8 MB</span></p>
       </div>
     </div>
@@ -208,7 +208,7 @@ footer{border-top:1px solid var(--line);padding:28px 0}
 
 <footer>
   <div class="wrap foot-b">
-    <span>Questions? <a href="mailto:kauf.ben@gmail.com">kauf.ben@gmail.com</a></span>
+    <span>Questions? <a href="mailto:hello@tidysheet.co">hello@tidysheet.co</a></span>
     <span>© 2026 Tidy Sheet. Made for people who care how the print comes out.</span>
   </div>
 </footer>
@@ -222,7 +222,7 @@ $$("[data-appear]").forEach(el => { if (el.dataset.delay) el.style.transitionDel
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold: .15});
 $$("[data-appear]").forEach(el => io.observe(el));
 
-const SALT="n6qSIYBBXSm+pxh/A9l5tQ==", BOX="VyN1bG/ZwgWMlZAItICIOzIf0HKOnPU87KK+rYO66KQqu/DLFk5SJXt5Bj+WKSdxRX3JuUrTiSJ4eTwp6Jo2TDROJrykww==", CHECK="1a47ed47ca5f2384", ITER=150000;
+const SALT="t8n4g3Y1kUpwcm2+/8sfNQ==", BOX="lHGs5rEgoMSvKtBO+1DLDoVKabsaeyPUqxMtH/KwShIU7r8CLkqCQopthI9kLoDDDMb1Wrbm+3m9R+hNnccawRcC9/J6uQ==", CHECK="92656726785aec93", ITER=150000;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
 async function sha(...parts){ const n = parts.reduce((a,p)=>a+p.length,0), buf = new Uint8Array(n); let o=0; for(const p of parts){buf.set(p,o);o+=p.length} return new Uint8Array(await crypto.subtle.digest("SHA-256", buf)); }
